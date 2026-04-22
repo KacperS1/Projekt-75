@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZGŁOSZENIA</title>
+    <style>
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        header,footer {
+            background-color: maroon;
+            color: white;
+            padding: 10px;
+        }
+        #lewa {
+            width: 50%;
+            height: 500px;
+            background-color: lightsalmon;
+        }
+        #prawa {
+            width: 50%;
+            height: 500px;
+            background-color: darksalmon;
+        }
+        h1,h2,h3 {
+            text-align: center;
+        }
+        main {
+            display: flex;
+        }
+        #button {
+            background-color: maroon;
+            color: white;
+            margin-left: 20px;
+            padding: 10px;
+            border: none;
+            border-radius: 20px;
+        }
+        #button:hover {
+            background-color: white;
+            color: maroon;
+        }
+        ul {
+            list-style-type: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Zgłoszenia wydarzeń</h1>
+    </header>
+
+    <main>
+
+        <section id="lewa">
+            <h2>Personel</h2>
+            <form>
+                <input type="radio" name="personel" id="policjant">Policjant
+                <input type="radio" name="personel" id="Ratownik">Ratownik
+                <input type="button" value="Pokaż" id="button">
+            </form>
+        </section>
+
+        <section id="prawa">
+            <h2>Nowe zgłoszenie</h2>
+            <ul>
+                <li>Nowak</li>
+                <li>Mizera</li>
+            </ul>
+            <form>
+                <label for="pole"></label>Wybierz id osoby z listy:
+                <input type="number" id="pole">
+                <input type="button" value="Dodaj zgłoszenie" id="button">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Stronę wykonał:</p>
+    </footer>
+</body>
+</html>
